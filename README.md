@@ -68,6 +68,6 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 
 ## Tecnologías complementarias
 
-- **Lenguajes y plataformas.** JavaScript, PHP, Java, C, C++, SQL, React Native y WordPress.
-- **Análisis y experimentación.** pandas, NumPy, scikit-learn, SHAP, Plotly y Jupyter.
-- **Colaboración y documentación.** Git, GitHub, Scrum y LaTeX. Inglés B2.
+- **Lenguajes y plataformas.** Python, JavaScript, PHP, Java, C, C++, SQL, React Native y WordPress.
+- **Análisis y experimentación.** pandas, NumPy, scikit-learn, SHAP, Plotly, ggplot2 y Jupyter.
+- **Colaboración y documentación.** Git, GitHub, Scrum, Kanban, Jira, ClickUp, Slack y LaTeX. Inglés B2.
