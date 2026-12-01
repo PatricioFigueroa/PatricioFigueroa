@@ -13,7 +13,9 @@ Fui reconocido por la PUCV como **mejor estudiante de Ingeniería Civil Informá
 
 ### Mapa de errores M1
 
-Herramienta en desarrollo para identificar qué confusión conceptual puede explicar una respuesta incorrecta en matemática. Afiné el modelo de embeddings `multilingual-e5-small` y lo evalué contra BM25 y el modelo base usando cinco particiones por pregunta. En ese conjunto, el **MAP@25 pasó de 0,061 a 0,208** frente a la referencia zero-shot.
+**En desarrollo.**
+
+Herramienta para identificar qué confusión conceptual puede explicar una respuesta incorrecta en matemática. Afiné el modelo de embeddings `multilingual-e5-small` y lo evalué contra BM25 y el modelo base usando cinco particiones por pregunta. En ese conjunto, el **MAP@25 pasó de 0,061 a 0,208** frente a la referencia zero-shot.
 
 También desarrollé una interfaz con **Angular, Ionic y TypeScript** y un servicio con **Express y LLM** para estructurar preguntas y generar ejercicios de refuerzo. [Ver código y evaluación](https://github.com/PatricioFigueroa/mapa-errores-m1)
 
