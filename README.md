@@ -1,13 +1,26 @@
 # Patricio Figueroa Gallardo
 
-**Desarrollo full stack, machine learning e IA aplicada**  
+![Machine learning e ingeniería de software. Ilustración de series temporales.](assets/profile-banner.png)
+
+**Machine learning · IA aplicada · Desarrollo full stack**  
 Quinto año de Ingeniería Civil Informática, PUCV · Región de Valparaíso, Chile
 
-Desarrollo aplicaciones web y trabajo con modelos de IA para educación, series temporales y teledetección. Me interesa llevar un problema desde los datos hasta una interfaz que otras personas puedan usar, con pruebas y evaluaciones que permitan entender en qué casos funciona.
+Desarrollo modelos y aplicaciones para problemas de educación, series temporales y teledetección. Mi trabajo abarca la preparación de datos, el entrenamiento y la evaluación de modelos, y el desarrollo de interfaces para usar los resultados.
 
-Fui reconocido por la PUCV como **mejor estudiante de Ingeniería Civil Informática de la cohorte 2022**. Estoy disponible para práctica entre enero e inicios de marzo de 2027.
+La PUCV me reconoció como **mejor estudiante de Ingeniería Civil Informática de la cohorte 2022**.  
+Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
-[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Repositorios públicos](https://github.com/PatricioFigueroa?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Repositorios públicos](https://github.com/PatricioFigueroa?tab=repositories) · [Demo de pronóstico](https://patriciofigueroa.github.io/aconcagua-caudal/)
+
+## Áreas de trabajo
+
+| Área | Experiencia aplicada |
+| --- | --- |
+| **Deep learning y series temporales** | He trabajado con **RNN, LSTM, transformers convolucionales (ConvTransformer)** y modelos preentrenados como TimesFM. Entreno modelos con **PyTorch y CUDA** y los comparo con métodos de referencia usando particiones acordes al problema. |
+| **Modelos de lenguaje y ajuste fino** | He trabajado en el **ajuste fino y la ejecución local de Qwen**, y afiné **multilingual-e5-small** para recuperación semántica. Trabajo con **Ollama** para inferencia local y con **sentence-transformers** para entrenamiento y evaluación de embeddings. |
+| **RAG y flujos agénticos** | Construyo flujos con **LangChain, LangGraph y ChromaDB** que recuperan información, enrutan consultas y verifican que la respuesta tenga respaldo en las fuentes. He usado **Ragas** en evaluación de sistemas RAG. |
+| **Teledetección e IA explicable** | Preparo series **Sentinel-2** con **Google Earth Engine** y trabajo en la interpretación de relaciones entre variables en modelos temporales. Registro experimentos con **Weights & Biases**. |
+| **Ingeniería de software** | Desarrollo APIs REST, interfaces web y pruebas automatizadas. Mis principales herramientas son **Python, TypeScript, FastAPI, Express, React, Angular e Ionic**. |
 
 ## Proyectos destacados
 
@@ -53,8 +66,8 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 - **Arquitectura y automatización.** Colaboré en documentación de arquitectura, revisión de requisitos y automatización de flujos de trabajo para proyectos académicos, con **Python, PowerShell, Git, LaTeX y Obsidian**.
 - **Prototipos de machine learning.** Experimenté con recuperación semántica y evaluación de modelos para tareas educativas, usando **Python, PyTorch y sentence-transformers**.
 
-## Herramientas
+## Tecnologías complementarias
 
-- **Desarrollo:** Python, TypeScript, JavaScript, PHP, Java, C, C++ y SQL. FastAPI, Express, React, Angular, Ionic, React Native y WordPress.
-- **IA y datos:** PyTorch, scikit-learn, transformers, SHAP, embeddings, RAG, LangGraph, ChromaDB, CUDA y Weights & Biases.
-- **Investigación y colaboración:** Sentinel-2, Google Earth Engine, Git, GitHub, Scrum y LaTeX. Inglés B2.
+- **Lenguajes y plataformas.** JavaScript, PHP, Java, C, C++, SQL, React Native y WordPress.
+- **Análisis y experimentación.** pandas, NumPy, scikit-learn, SHAP, Plotly y Jupyter.
+- **Colaboración y documentación.** Git, GitHub, Scrum y LaTeX. Inglés B2.
