@@ -60,7 +60,6 @@ Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidade
 
 | Proyecto | Qué desarrollé o exploré |
 | --- | --- |
-| [ChileAtiende RAG](https://github.com/PatricioFigueroa/Chile-Atiende-RAG) | Proyecto grupal de búsqueda semántica y respuestas con fuentes sobre trámites chilenos, con enrutamiento en LangGraph. Este repositorio contiene solo el corpus: fichas de trámites de ChileAtiende en PDF. |
 | [BlockBreaker](https://github.com/PatricioFigueroa/Proyecto-juego-grupo-11-BlockBreaker) | Videojuego grupal de ruptura de bloques en **Java y LibGDX**, con niveles, colisiones, poderes y pantallas de juego. |
 | [Gestor de inventario](https://github.com/PatricioFigueroa/Proyecto-v0.1) | Proyecto grupal en **C** para gestionar productos, ventas y existencias, con tablas hash, listas, heaps y archivos CSV. |
 | [Gestor de perfiles de jugadores](https://github.com/PatricioFigueroa/Tarea-de-estructura-parte-2) | Ejercicio en **C** para administrar jugadores e ítems con tablas hash, listas y pilas. |
