@@ -44,6 +44,12 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 
 **Python, pandas, scikit-learn, Streamlit, Plotly y GitHub Pages.** [Probar el tablero](https://patriciofigueroa.github.io/aconcagua-caudal/) · [Ver código y resultados](https://github.com/PatricioFigueroa/aconcagua-caudal)
 
+### Optimizador de horarios escolares
+
+Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidades y preferencias. Compara un constructivo, primera mejora, recocido simulado y una búsqueda híbrida con propagación, retroceso acotado y reparación. En la validación con instancias saturadas, el recocido original encontró horarios factibles en **3 de 24** casos y el híbrido en **24 de 24**. El híbrido también igualó los cuatro óptimos certificados con CP-SAT.
+
+**Python, Pyodide, Web Worker y GitHub Pages.** [Probar la demo](https://patriciofigueroa.github.io/optimizador-horarios/) · [Ver código y evaluación](https://github.com/PatricioFigueroa/optimizador-horarios)
+
 ## Experiencia e investigación
 
 - **Inria Chile · Práctica profesional, 2025.** Construí pipelines de datos para agricultura de precisión, desde la preparación de series satelitales hasta la comparación de arquitecturas de machine learning. Trabajé con **Python, Sentinel-2 y Google Earth Engine**, en un equipo con Scrum. El trabajo dio origen a mi tesis.
@@ -54,7 +60,7 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 
 | Proyecto | Qué desarrollé o exploré |
 | --- | --- |
-| [ChileAtiende RAG](https://github.com/PatricioFigueroa/Chile-Atiende-RAG) | Proyecto grupal de búsqueda semántica y respuestas con fuentes sobre trámites chilenos, con enrutamiento en LangGraph. El repositorio público reúne los documentos del corpus. |
+| [ChileAtiende RAG](https://github.com/PatricioFigueroa/Chile-Atiende-RAG) | Proyecto grupal de búsqueda semántica y respuestas con fuentes sobre trámites chilenos, con enrutamiento en LangGraph. Este repositorio contiene solo el corpus: fichas de trámites de ChileAtiende en PDF. |
 | [BlockBreaker](https://github.com/PatricioFigueroa/Proyecto-juego-grupo-11-BlockBreaker) | Videojuego grupal de ruptura de bloques en **Java y LibGDX**, con niveles, colisiones, poderes y pantallas de juego. |
 | [Gestor de inventario](https://github.com/PatricioFigueroa/Proyecto-v0.1) | Proyecto grupal en **C** para gestionar productos, ventas y existencias, con tablas hash, listas, heaps y archivos CSV. |
 | [Gestor de perfiles de jugadores](https://github.com/PatricioFigueroa/Tarea-de-estructura-parte-2) | Ejercicio en **C** para administrar jugadores e ítems con tablas hash, listas y pilas. |
