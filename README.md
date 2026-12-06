@@ -41,6 +41,14 @@ Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
 ## Proyectos destacados
 
+### Agente de cobranza
+
+Desarrollé un asistente conversacional para cobranza de créditos de consumo en Chile, con datos ficticios. Desde el chat puede consultar saldos, generar enlaces de pago de prueba, registrar compromisos de pago y derivar casos a un ejecutivo. La interfaz muestra las gestiones realizadas en cada conversación.
+
+El servidor limita las herramientas a la cuenta del titular. Antes de mostrar una respuesta, valida los montos y enlaces contra los registros y las acciones del agente. Las gestiones de contacto se revisan con reglas configurables. El modo guionado pasó **32 conversaciones simuladas** que cubren el manejo de montos, la privacidad entre cuentas, la derivación y las acciones esperadas.
+
+**Claude, FastAPI, PostgreSQL, Vue 3 y TypeScript.** [Ver código y evaluación](https://github.com/PatricioFigueroa/agente-cobranza)
+
 ### Mapa de errores M1
 
 **En desarrollo.**
@@ -69,16 +77,6 @@ Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidade
 
 **Python, Pyodide, Web Worker y GitHub Pages.** [Probar la demo](https://patriciofigueroa.github.io/optimizador-horarios/) · [Ver código y evaluación](https://github.com/PatricioFigueroa/optimizador-horarios)
 
-## Otros repositorios públicos
-
-| Proyecto | Qué desarrollé o exploré |
-| --- | --- |
-| [Agente de cobranza](https://github.com/PatricioFigueroa/agente-cobranza) | Prototipo con datos ficticios para consultar saldos y derivar casos a un ejecutivo. Valida que los montos de la respuesta provengan de los registros o de las herramientas usadas. **FastAPI, PostgreSQL, Vue y TypeScript**. |
-| [BlockBreaker](https://github.com/PatricioFigueroa/Proyecto-juego-grupo-11-BlockBreaker) | Videojuego grupal de ruptura de bloques en **Java y LibGDX**, con niveles, colisiones, poderes y pantallas de juego. |
-| [Gestor de inventario](https://github.com/PatricioFigueroa/Proyecto-v0.1) | Proyecto grupal en **C** para gestionar productos, ventas y existencias, con tablas hash, listas, heaps y archivos CSV. |
-| [Gestor de perfiles de jugadores](https://github.com/PatricioFigueroa/Tarea-de-estructura-parte-2) | Ejercicio en **C** para administrar jugadores e ítems con tablas hash, listas y pilas. |
-| [Métodos numéricos](https://github.com/PatricioFigueroa/Informe-metodo-numerico) | Cuaderno de **Jupyter/Colab** con implementación de regresión lineal y cálculo de métricas de ajuste en **Python, NumPy y Matplotlib**. |
-
 ## Repositorios privados y colaboraciones sin enlace
 
 - **Estación de Monitoreo Ambiental (EMA) · PUCV, 2026.** Trabajé en una app móvil para configurar y monitorear una estación basada en **ESP32**. Usé **React Native y Expo**, con **Android Studio y Xcode** como entornos de desarrollo. La app se comunica por **Bluetooth de baja energía (BLE)** y **Wi‑Fi**.
@@ -87,6 +85,7 @@ Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidade
 - **Software para docentes.** Además de la bolsa de empleo, trabajé en un prototipo de registro web con **Angular, Ionic, TypeScript y Express**.
 - **Arquitectura y automatización.** Colaboré en documentación de arquitectura, revisión de requisitos y automatización de flujos de trabajo para proyectos académicos, con **Python, PowerShell, Git, LaTeX y Obsidian**.
 - **Prototipos de machine learning.** Experimenté con recuperación semántica y evaluación de modelos para tareas educativas, usando **Python, PyTorch y sentence-transformers**.
+- **Trabajos de universidad.** Ejercicios y proyectos grupales de programación, estructuras de datos y métodos numéricos.
 
 ## Formación complementaria y reconocimientos
 
