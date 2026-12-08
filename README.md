@@ -10,7 +10,7 @@ Desarrollo modelos y aplicaciones para problemas de educación, series temporale
 La PUCV me reconoció como **mejor estudiante de Ingeniería Civil Informática de la cohorte 2022**.  
 Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
-[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Repositorios públicos](https://github.com/PatricioFigueroa?tab=repositories) · [Demo de pronóstico](https://patriciofigueroa.github.io/aconcagua-caudal/)
+[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Proyectos públicos recientes](#proyectos-públicos-recientes) · [Demo de pronóstico](https://patriciofigueroa.github.io/aconcagua-caudal/)
 
 ## Áreas de trabajo
 
@@ -39,7 +39,7 @@ Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 - Desarrollo un sistema para extraer relaciones candidatas entre variables a partir de lo que aprende un **transformer**, con el fin de acotar las hipótesis que se evalúan después.
 - Uso series **Sentinel-2** de un viñedo como caso de estudio. Trabajo con **Google Earth Engine, PyTorch y CUDA**, registro los experimentos en **Weights & Biases** y documento el proceso en **Obsidian**.
 
-## Proyectos destacados
+## Proyectos públicos recientes
 
 ### Agente de cobranza
 
@@ -71,12 +71,6 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 
 **Python, pandas, scikit-learn, Streamlit, Plotly y GitHub Pages.** [Probar el tablero](https://patriciofigueroa.github.io/aconcagua-caudal/) · [Ver código y resultados](https://github.com/PatricioFigueroa/aconcagua-caudal)
 
-### Optimizador de horarios escolares
-
-Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidades y preferencias. Compara un constructivo, primera mejora, recocido simulado y una búsqueda híbrida con propagación, retroceso acotado y reparación. En la validación con instancias saturadas, el recocido original encontró horarios factibles en **3 de 24** casos y el híbrido en **24 de 24**. El híbrido también igualó los cuatro óptimos certificados con CP-SAT.
-
-**Python, Pyodide, Web Worker y GitHub Pages.** [Probar la demo](https://patriciofigueroa.github.io/optimizador-horarios/) · [Ver código y evaluación](https://github.com/PatricioFigueroa/optimizador-horarios)
-
 ## Repositorios privados y colaboraciones sin enlace
 
 - **Estación de Monitoreo Ambiental (EMA) · PUCV, 2026.** Trabajé en una app móvil para configurar y monitorear una estación basada en **ESP32**. Usé **React Native y Expo**, con **Android Studio y Xcode** como entornos de desarrollo. La app se comunica por **Bluetooth de baja energía (BLE)** y **Wi‑Fi**.
@@ -85,7 +79,6 @@ Demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidade
 - **Software para docentes.** Además de la bolsa de empleo, trabajé en un prototipo de registro web con **Angular, Ionic, TypeScript y Express**.
 - **Arquitectura y automatización.** Colaboré en documentación de arquitectura, revisión de requisitos y automatización de flujos de trabajo para proyectos académicos, con **Python, PowerShell, Git, LaTeX y Obsidian**.
 - **Prototipos de machine learning.** Experimenté con recuperación semántica y evaluación de modelos para tareas educativas, usando **Python, PyTorch y sentence-transformers**.
-- **Trabajos de universidad.** Ejercicios y proyectos grupales de programación, estructuras de datos y métodos numéricos.
 
 ## Formación complementaria y reconocimientos
 
