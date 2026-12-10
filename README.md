@@ -73,7 +73,7 @@ Tablero para comparar pronósticos de **7 a 360 días** con el caudal observado 
 
 ### Optimizador de horarios escolares
 
-El proyecto nació de un trabajo de optimización que hice con Gabriel Sanzana. A partir de ese informe y su notebook de búsqueda local, la versión actual incorpora una demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidades y preferencias. Compara un constructivo, primera mejora, recocido simulado y una búsqueda híbrida con propagación, retroceso acotado y reparación. En la validación con instancias saturadas, el recocido original encontró horarios factibles en **3 de 24** casos y el híbrido en **24 de 24**. El híbrido también igualó los cuatro óptimos certificados con CP-SAT.
+Proyecto basado en un trabajo de optimización del que [Gabriel Sanzana](https://github.com/GabrielSanzana) y yo somos coautores. A partir de ese informe y su notebook de búsqueda local, la versión actual incorpora una demo que asigna sesiones a bloques y salas con disponibilidad, incompatibilidades y preferencias. Compara un constructivo, primera mejora, recocido simulado y una búsqueda híbrida con propagación, retroceso acotado y reparación. En la validación con instancias saturadas, el recocido original encontró horarios factibles en **3 de 24** casos y el híbrido en **24 de 24**. El híbrido también igualó los cuatro óptimos certificados con CP-SAT.
 
 **Python, Pyodide, Web Worker y GitHub Pages.** [Probar la demo](https://patriciofigueroa.github.io/optimizador-horarios/) · [Ver código y evaluación](https://github.com/PatricioFigueroa/optimizador-horarios)
 
