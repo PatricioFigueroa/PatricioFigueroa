@@ -10,7 +10,7 @@ Desarrollo modelos y aplicaciones para problemas de educación, series temporale
 La PUCV me reconoció como **mejor estudiante de Ingeniería Civil Informática de la cohorte 2022**.  
 Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
-[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Proyectos públicos recientes](#proyectos-públicos-recientes) · [Demo de pronóstico](https://patriciofigueroa.github.io/aconcagua-caudal/)
+[LinkedIn](https://www.linkedin.com/in/patricio-figueroa-gallardo-6a866133a) · [Proyectos públicos recientes](#proyectos-públicos-recientes) · [Demo de Mapa de errores](https://patriciofigueroa.github.io/mapa-errores-m1/) · [Demo de pronóstico](https://patriciofigueroa.github.io/aconcagua-caudal/)
 
 ## Áreas de trabajo
 
@@ -41,6 +41,16 @@ Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
 ## Proyectos públicos recientes
 
+### Mapa de errores M1
+
+Demo técnica que estima qué error conceptual puede explicar una alternativa incorrecta en matemática PAES M1. Afiné el modelo de embeddings `multilingual-e5-small` con los datos de la competencia Eedi, que incluyen un catálogo de 2.587 errores conceptuales. En validación cruzada de cinco particiones por pregunta, el **MAP@25 pasó de 0,061 a 0,208** frente al modelo sin afinar.
+
+En una evaluación pre-registrada con 375 preguntas no usadas para entrenar, el primer candidato del buscador coincidió con la etiqueta en **9,3 %** de los casos. Cuando un modelo de lenguaje eligió entre los 25 primeros candidatos, la coincidencia llegó a **23,2 %** (+13,9 puntos; IC95 % de +9,7 a +18,0). Un flujo con router y agente especialista obtuvo 5,6 puntos menos que la llamada única. En español, con un catálogo borrador de 74 errores generado con IA, el buscador coincidió en 23 % con el consenso de etiquetadores automáticos; esas etiquetas no tienen revisión docente.
+
+La app ejecuta el modelo en el navegador (ONNX cuantizado con transformers.js), funciona sin conexión y genera las preguntas de práctica con plantillas aleatorias. No tiene validación con estudiantes ni docentes, y los pesos son de uso no comercial (CC BY-NC). El repositorio incluye además un verificador con **SymPy** para detectar alternativas equivalentes y un servicio **Express** opcional con modelos de lenguaje.
+
+**Python, PyTorch, sentence-transformers, ONNX, Angular, Ionic y TypeScript.** [Probar la demo](https://patriciofigueroa.github.io/mapa-errores-m1/) · [Ver código y resultados](https://github.com/PatricioFigueroa/mapa-errores-m1) · [Evaluación pre-registrada](https://github.com/PatricioFigueroa/mapa-errores-m1/blob/main/docs/results/eedi-e2e.md)
+
 ### Agente de cobranza
 
 Desarrollé un asistente conversacional para cobranza de créditos de consumo en Chile, con datos ficticios. Desde el chat puede consultar saldos, generar enlaces de pago de prueba, registrar compromisos de pago y derivar casos a un ejecutivo. La interfaz muestra las gestiones realizadas en cada conversación.
@@ -48,16 +58,6 @@ Desarrollé un asistente conversacional para cobranza de créditos de consumo en
 El servidor limita las herramientas a la cuenta del titular. Antes de mostrar una respuesta, valida los montos y enlaces contra los registros y las acciones del agente. Las gestiones de contacto se revisan con reglas configurables. El modo guionado pasó **32 conversaciones simuladas** que cubren el manejo de montos, la privacidad entre cuentas, la derivación y las acciones esperadas.
 
 **Claude, FastAPI, PostgreSQL, Vue 3 y TypeScript.** [Ver código y evaluación](https://github.com/PatricioFigueroa/agente-cobranza)
-
-### Mapa de errores M1
-
-**En desarrollo.**
-
-Herramienta para identificar qué confusión conceptual puede explicar una respuesta incorrecta en matemática. Afiné el modelo de embeddings `multilingual-e5-small` y lo evalué contra BM25 y el modelo base usando cinco particiones por pregunta. En ese conjunto, el **MAP@25 pasó de 0,061 a 0,208** frente a la referencia zero-shot.
-
-El prototipo tiene una interfaz para estudiantes y docentes con **Angular, Ionic y TypeScript**, y un servicio **Express** con modelos de lenguaje para estructurar preguntas y redactar ejercicios de refuerzo. También implementé un verificador con **SymPy** para detectar alternativas duplicadas o equivalentes y comprobar la consistencia de las claves.
-
-En un piloto con Eedi comparé una llamada directa, un agente que carga fichas por tema y un flujo con router y especialista. Revisé las trazas para identificar en qué casos el router dejaba la etiqueta correcta fuera del alcance del especialista. [Código y evaluación](https://github.com/PatricioFigueroa/mapa-errores-m1) · [Informe del piloto](https://github.com/PatricioFigueroa/mapa-errores-m1/blob/main/docs/results/bench-piloto.md)
 
 ### Aula Matemática
 
