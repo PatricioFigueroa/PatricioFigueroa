@@ -24,11 +24,10 @@ Estoy disponible para práctica **de enero a inicios de marzo de 2027**.
 
 ## Experiencia profesional e investigación
 
-### [matematicas.cl](https://matematicas.cl/) · Desarrollo de software educativo y clases de física · 2023–2026
+### [matematicas.cl](https://matematicas.cl/) · Asesor tecnológico y desarrollador de software · 2023–actualidad
 
-- Trabajo en una bolsa de empleo docente como plugin de **WordPress**. Implementé una API REST en **PHP**, autenticación JWT para colegios, moderación de avisos y datos estructurados para Google for Jobs. El proyecto incluye límites de solicitudes, cabeceras de seguridad y pruebas automatizadas en PHP y JavaScript.
-- Automaticé la corrección de evaluaciones y el cálculo de indicadores de desempeño individuales y grupales. También desarrollé herramientas en **Python** alineadas con los Objetivos de Aprendizaje de matemáticas y trabajé con **Google Workspace**.
-- Impartí clases de física y participé en el trabajo de SEO y en la redacción de artículos sobre IA.
+- **Asesoría tecnológica (desde 2023).** Automaticé la corrección de evaluaciones y el cálculo de indicadores de desempeño individuales y grupales, desarrollé herramientas en **Python** alineadas con los Objetivos de Aprendizaje y apoyé la gestión con **Google Workspace**, el SEO del sitio y artículos sobre IA. También impartí clases de física.
+- **Desarrollo de software (desde 2026).** Diseñé y desarrollé **Empleo Docente**, una bolsa de trabajo con API REST en **PHP** sobre **WordPress** (detalle en [repositorios privados](#repositorios-privados-y-colaboraciones-sin-enlace)), y un prototipo de registro docente con **Angular, Ionic y Express**.
 
 ### Inria Chile · Práctica profesional de verano · 2025
 
@@ -79,10 +78,20 @@ Proyecto basado en un trabajo de optimización del que [Gabriel Sanzana](https:/
 
 ## Repositorios privados y colaboraciones sin enlace
 
+- **Empleo Docente · bolsa de trabajo para colegios y docentes · matematicas.cl, 2026.** Plugin de **WordPress** con API REST en **PHP 8** para que los colegios publiquen ofertas y los docentes las encuentren desde el teléfono.
+  - **Cuentas y roles.** Cuentas de docente y de colegio con registro verificado por código. Los colegios requieren aprobación administrativa y cada oferta pasa por moderación antes de publicarse; editar una oferta la devuelve a revisión.
+  - **Autenticación.** JWT en cookie `HttpOnly` y `SameSite=Strict` con protección CSRF, revocación de sesiones al cambiar contraseña o correo, contraseñas con bcrypt y rechazo de contraseñas filtradas mediante consulta con k-anonimato.
+  - **Protección contra abuso.** Límites de intentos por IP y por cuenta, respuestas que no revelan si un correo existe, tope global de correos salientes y alertas automáticas ante patrones anómalos.
+  - **Seguridad web.** Content Security Policy con nonce, cabeceras de seguridad y registro de auditoría con correos seudonimizados e IP truncadas.
+  - **Integridad de datos.** Escrituras atómicas por lote con control de concurrencia optimista: si los datos cambiaron entre la lectura y la escritura, la operación se rechaza (HTTP 409) en lugar de sobrescribir.
+  - **Privacidad.** Consentimientos versionados, exportación de datos de la cuenta, eliminación con anonimización y purga programada según plazos de retención. Los datos de contacto nunca se exponen en las páginas públicas.
+  - **SEO.** Página pública por oferta con datos estructurados `JobPosting` para Google for Jobs, sitemap nativo y respuestas 404/410 para ofertas no vigentes.
+  - **Interfaz.** Pensada primero para móvil, con filtros por área, ubicación, contrato, renta y jornada, contraste AA y controles táctiles de 44 px.
+  - **Calidad.** Pruebas automatizadas con PHPUnit y Node, ESLint y un empaquetado de despliegue que verifica que no se incluyan archivos de desarrollo ni secretos.
 - **Estación de Monitoreo Ambiental (EMA) · PUCV, 2026.** Trabajé en una app móvil para configurar y monitorear una estación basada en **ESP32**. Usé **React Native y Expo**, con **Android Studio y Xcode** como entornos de desarrollo. La app se comunica por **Bluetooth de baja energía (BLE)** y **Wi‑Fi**.
 - **ChileAtiende RAG.** Proyecto grupal para consultar fichas de trámites chilenos. Trabajé en un flujo que combina búsqueda semántica, enrutamiento con **LangGraph** y respuestas respaldadas por las fichas recuperadas.
 - **Chatbot tutor de ciberseguridad.** Colaboré en un prototipo educativo con **Python, FastAPI, React y Vite**. Mi aporte se centró en el componente **RAG** para recuperar material de apoyo durante la conversación.
-- **Software para docentes.** Además de la bolsa de empleo, trabajé en un prototipo de registro web con **Angular, Ionic, TypeScript y Express**.
+- **Registro de docentes.** Prototipo web con **Angular, Ionic, TypeScript y Express**.
 - **Arquitectura y automatización.** Colaboré en documentación de arquitectura, revisión de requisitos y automatización de flujos de trabajo para proyectos académicos, con **Python, PowerShell, Git, LaTeX y Obsidian**.
 - **Prototipos de machine learning.** Experimenté con recuperación semántica y evaluación de modelos para tareas educativas, usando **Python, PyTorch y sentence-transformers**.
 
@@ -90,7 +99,7 @@ Proyecto basado en un trabajo de optimización del que [Gabriel Sanzana](https:/
 
 - **Inglés B2.** Diagnóstico PUCV/Cambridge (2022) y exención de las asignaturas de inglés de la PUCV.
 - **Cursos y talleres.** Segunda Escuela de Invierno de Ingeniería Matemática, Universidad de Valparaíso (2021). Taller de Razonamiento Matemático, Pontificia Universidad Católica de Chile (2019–2020).
-- **Reconocimientos.** PUCV, mejor rendimiento académico entre los ingresados en 2022 (2023). Medalla de bronce en el XVIII Campeonato Escolar de Matemáticas (CMAT, 2020).
+- **Reconocimientos.** PUCV, mejor rendimiento académico entre los ingresados en 2022 (2023). Medalla de cobre en el XVIII Campeonato Escolar de Matemáticas (CMAT, 2020).
 
 ## Tecnologías complementarias
 
